@@ -1,0 +1,16 @@
+timezone: "Asia/Taipei"
+# -1 = 抓昨天完整一天（00:00-23:59），適合排程在午夜 00:05 執行；0 = 抓今天（適合 23:00 等跨日前執行）
+target_date_offset_days: -1
+notebook_title_template: "{date} 財經與選股重點"
+exclude_shorts: true
+skip_if_no_videos: true
+wait_for_processing: true
+poll_timeout_seconds: 180
+poll_interval_seconds: 5
+max_title_length: 120
+
+sources:
+  - name: "範例財經頻道"
+    url: "https://www.youtube.com/@example_channel"
+  - name: "範例播放清單"
+    url: "https://www.youtube.com/playlist?list=PL_EXAMPLE_PLAYLIST_ID"
